@@ -18,6 +18,12 @@ function v1(options, buf, offset) {
   var i = buf && offset || 0;
   var b = buf || [];
 
+  if (buf) {
+    if (i < 0 || i + 16 > buf.length) {
+      throw new RangeError('UUID byte range ' + i + ':' + (i + 15) + ' is out of buffer bounds');
+    }
+  }
+
   options = options || {};
   var node = options.node || _nodeId;
   var clockseq = options.clockseq !== undefined ? options.clockseq : _clockseq;

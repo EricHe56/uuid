@@ -134,7 +134,7 @@ Example: In-place generation of two binary IDs
 
 ```javascript --run v1
 // Generate two ids in an array
-const arr = new Array();
+const arr = new Array(32);
 uuidv1(null, arr, 0);  // RESULT
 uuidv1(null, arr, 16); // RESULT
 ```
@@ -201,7 +201,7 @@ uuidv4(v4options); // RESULT
 Example: Generate two IDs in a single buffer
 
 ```javascript --run v4
-const buffer = new Array();
+const buffer = new Array(32);
 uuidv4(null, buffer, 0);  // RESULT
 uuidv4(null, buffer, 16); // RESULT
 ```

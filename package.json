@@ -1,6 +1,6 @@
 {
-  "name": "uuid",
-  "version": "3.4.0",
+  "name": "@eriche/uuid",
+  "version": "3.4.0-patch.1",
   "description": "RFC4122 (v1, v4, and v5) UUIDs",
   "commitlint": {
     "extends": [

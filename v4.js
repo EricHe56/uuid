@@ -18,6 +18,10 @@ function v4(options, buf, offset) {
 
   // Copy bytes to buffer, if provided
   if (buf) {
+    if (i < 0 || i + 16 > buf.length) {
+      throw new RangeError('UUID byte range ' + i + ':' + (i + 15) + ' is out of buffer bounds');
+    }
+
     for (var ii = 0; ii < 16; ++ii) {
       buf[i + ii] = rnds[ii];
     }
